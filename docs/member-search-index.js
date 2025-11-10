@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"PersegiPanjang","l":"hitungKeliling()"},{"p":"<Unnamed>","c":"PersegiPanjang","l":"hitungLuas()"},{"p":"<Unnamed>","c":"PersegiPanjang","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"<Unnamed>","c":"PersegiPanjang","l":"PersegiPanjang(double, double)","u":"%3Cinit%3E(double,double)"}];updateSearchResults();
